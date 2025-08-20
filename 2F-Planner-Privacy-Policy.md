@@ -1,5 +1,3 @@
-# 2F Planner Privacy Policy
-
 Last updated: 20 Aug 2025
 
 We respects your privacy. This Privacy Policy explains how our application handles user information.
